@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Listen/Listen.vcxproj" Id="23a03149-c6ee-4ed2-a139-1190e4ebe138" />
+</Solution>
